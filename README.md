@@ -31,11 +31,11 @@
     <br/>
     
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#359](https://github.com/Jadhielv/ACGSS/issues/359) in [Jadhielv/ACGSS](https://github.com/Jadhielv/ACGSS)
-2. ❌ Merged PR [#874](https://github.com/Jadhielv/ITL/pull/874) in [Jadhielv/ITL](https://github.com/Jadhielv/ITL)
-3. 💪 Opened PR [#874](https://github.com/Jadhielv/ITL/pull/874) in [Jadhielv/ITL](https://github.com/Jadhielv/ITL)
-4. ❌ Merged PR [#873](https://github.com/Jadhielv/ITL/pull/873) in [Jadhielv/ITL](https://github.com/Jadhielv/ITL)
-5. 💪 Opened PR [#873](https://github.com/Jadhielv/ITL/pull/873) in [Jadhielv/ITL](https://github.com/Jadhielv/ITL)
+1. 🗣 Commented on [#362](https://github.com/Jadhielv/ACGSS/issues/362) in [Jadhielv/ACGSS](https://github.com/Jadhielv/ACGSS)
+2. 🗣 Commented on [#359](https://github.com/Jadhielv/ACGSS/issues/359) in [Jadhielv/ACGSS](https://github.com/Jadhielv/ACGSS)
+3. ❌ Merged PR [#874](https://github.com/Jadhielv/ITL/pull/874) in [Jadhielv/ITL](https://github.com/Jadhielv/ITL)
+4. 💪 Opened PR [#874](https://github.com/Jadhielv/ITL/pull/874) in [Jadhielv/ITL](https://github.com/Jadhielv/ITL)
+5. ❌ Merged PR [#873](https://github.com/Jadhielv/ITL/pull/873) in [Jadhielv/ITL](https://github.com/Jadhielv/ITL)
 <!--END_SECTION:activity-->
 </details>
 
